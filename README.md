@@ -365,6 +365,8 @@ I am particularly interested in practical automation for small and medium-sized 
 
 # Contact
 
-- GitHub: [inna-siliaieva](https://github.com/inna-siliaieva)
-- LinkedIn: coming soon
+- 🌐 [Business Website](https://inna-siliaieva.github.io/business-operations-automation/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/inna-siliaieva)
+- 💻 [GitHub](https://github.com/inna-siliaieva)
+- ✉️ Email: inna.digital.services@gmail.com
 
